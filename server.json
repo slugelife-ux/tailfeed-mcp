@@ -1,0 +1,26 @@
+{
+ "_comment": "TailFeed Network MCP - official registry entry",
+ "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+ "name": "dev.tailfeed.network/mcp",
+ "displayName": "TailFeed Network MCP",
+ "description": "Onchain AggregatorV3 price feeds for Robinhood Chain stock tokens + agent manifests.",
+ "version": "1.0.0",
+ "websiteUrl": "https://tailfeed.dev",
+ "repositoryUrl": "https://github.com/slugelife-ux/tailfeed-mcp",
+ "licenses": [
+  {
+   "type": "MIT",
+   "url": "https://github.com/slugelife-ux/tailfeed-mcp/blob/main/LICENSE"
+  }
+ ],
+ "packages": [
+  {
+   "registryType": "mcpb",
+   "identifier": "https://github.com/slugelife-ux/tailfeed-mcp/releases/download/v1.0.0/tailfeed-mcp-1.0.0.mcpb",
+   "fileSha256": "435139a2920f49a4e795952ab9e41bc3a8f68c263e77888dc8101caaf221b123",
+   "transport": {
+    "type": "stdio"
+   }
+  }
+ ]
+}
