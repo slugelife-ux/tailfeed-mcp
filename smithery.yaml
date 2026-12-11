@@ -1,0 +1,8 @@
+# Smithery configuration for tailfeed-network MCP
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({ command: 'python3', args: ['server.py'], env: {} })
