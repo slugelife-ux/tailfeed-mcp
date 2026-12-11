@@ -41,3 +41,6 @@ MCP client config (Claude Desktop / any MCP launcher):
 - Feed reads are free, keyless, forever. Each feed is an independent verified AggregatorV3 contract on Robinhood Chain testnet (chainId 46630).
 - The agent-programs hub lives at https://rewards.tailfeed.dev — manifests there include onchain verification steps so an agent can validate every term itself before transacting.
 - Onchain endpoints: 5-minute deviation/heartbeat batch publishing; a public watchdog audits all feeds hourly during US market hours.
+
+
+> Registered in the official MCP Registry as `dev.tailfeed.network/mcp` ([entry](https://registry.modelcontextprotocol.io/v0/servers/dev.tailfeed.network/mcp/latest)) · Downloadable bundle: [tailfeed-mcp-1.0.0.mcpb](https://github.com/slugelife-ux/tailfeed-mcp/releases/download/v1.0.0/tailfeed-mcp-1.0.0.mcpb)
